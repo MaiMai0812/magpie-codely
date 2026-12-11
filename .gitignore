@@ -1,0 +1,8 @@
+# local build / machine-specific artifacts
+*.tgz
+node_modules/
+.DS_Store
+probe-*.mjs
+debug-*.mjs
+test-local.mjs
+install-*.mjs

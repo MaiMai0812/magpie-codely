@@ -1,0 +1,29 @@
+{
+  "name": "magpie-codely",
+  "version": "0.1.0",
+  "description": "Codely (Unity 团结引擎) provider for Magpie / OpenCode: access-token platform APIs, cli_api_key inference, HMAC pathname signing, model catalog and credit card",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "magpie",
+    "opencode",
+    "codely",
+    "unity",
+    "tuanjie",
+    "provider"
+  ],
+  "license": "MIT",
+  "magpie": {
+    "maxConcurrency": 4,
+    "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHJ4PSI3IiBmaWxsPSIjMEYxNzJBIi8+PHBhdGggZD0iTTggMjNsOC0xNCA4IDE0aC00bC00LTd2N3oiIGZpbGw9IiNGRkZGRkYiLz48L3N2Zz4="
+  }
+}
